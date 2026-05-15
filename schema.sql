@@ -2,8 +2,17 @@
 -- Entities: users, projects, tasks
 -- Relationships:
 -- 1 user can be assigned many tasks
+-- 1 user can be assigned many tasks
+-- 1 user can be assigned many tasks
+-- 1 user can be assigned many tasks
+-- 1 user can be assigned many tasks
+
 -- 1 project can contain many tasks
 -- each task belongs to exactly 1 user and exactly 1 project
+-- each task belongs to exactly 1 user and exactly 1 project
+-- each task belongs to exactly 1 user and exactly 1 project
+-- each task belongs to exactly 1 user and exactly 1 project
+-- each task belongs to exactly 1 user and exactly 1 project\
 
 DROP TABLE IF EXISTS tasks;
 DROP TABLE IF EXISTS projects;
